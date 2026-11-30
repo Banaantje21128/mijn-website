@@ -10,3 +10,24 @@ body {
     background-repeat: no-repeat;
     background-size: 100% 101%;
 }
+
+.outer-nav {
+    width: 100%;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+
+.nav-bar {
+    border: black solid 2px;
+    height: 40px;
+    width: 30%;
+    background: oldlace;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Inner-nav {
+    margin: 100px;
+}
